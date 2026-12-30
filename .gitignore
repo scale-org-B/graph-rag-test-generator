@@ -1,0 +1,47 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
+# Tool output
+out/
+e2e/.auth-headers.txt
+*.log
+
+
+# START Ruler Generated Files
+/.agent/rules/ruler.md
+/.agent/rules/ruler.md.bak
+/.codex/config.toml
+/.codex/config.toml.bak
+/AGENTS.md
+/AGENTS.md.bak
+/CLAUDE.md
+/CLAUDE.md.bak
+# END Ruler Generated Files
+e2e/agents/
+/.work/
+
+# builder run artifacts (reg-coverage writes here when run from module dir)
+.work/
+**/.work/
+e2e/.attach*-out/
+e2e/.gateway-e2e-out/
+e2e/.error-envelope-out/
+# 병렬 빌더 게이트/벤치 scratch (대용량 JAR·graph 출력 — 커밋 부적합)
+e2e/gate-*/
+e2e/bench-out-*/
+
+# subagent-driven-development scratch
+/.superpowers/
+
+# LLM 오라클: gradle :run CWD가 모듈 디렉터리일 때 캐시 write가 만드는 이중경로 가드
+graph-rag-builder/graph-rag-builder/

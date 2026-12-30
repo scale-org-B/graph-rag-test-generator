@@ -1,0 +1,6 @@
+{
+  "endpointId": "post-api-orders",
+  "testClassName": "OrdersPostTest",
+  "packageName": "io.graphrag.generated",
+  "authMode": "REAL"
+}
